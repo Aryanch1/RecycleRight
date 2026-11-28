@@ -44,7 +44,7 @@ and watch your diverted-from-landfill tally grow.
 
 ## Live link
 
-Live web app: coming soon (Vercel link is a publish step).
+Live web app: https://recycleright-mu.vercel.app
 
 ## Figma design
 
